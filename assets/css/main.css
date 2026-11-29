@@ -4332,10 +4332,10 @@ section,
 
 :root {
   /* Regolazioni separate DESKTOP */
-  --hero-title-size: 2.7rem;
+  --hero-title-size: 3rem;
   --projects-title-size: 2.5rem;
   --skills-title-size: 2.5rem;
-  --contact-title-size: 2.25rem; /* ridotto per allinearlo a "Let's Connect on LinkedIn" */
+  --contact-title-size: 3rem; /* ridotto per allinearlo a "Let's Connect on LinkedIn" */
   --contact-linkedin-heading-size: 2.25rem;
 
   /* Immagine nella sezione LinkedIn (DESKTOP) */
