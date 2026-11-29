@@ -4342,10 +4342,10 @@ section,
   --contact-split-img-max-width: 680px; 
 
   /* Regolazioni separate MOBILE (sotto i 768px) */
-  --hero-title-size-mobile: 1.9rem;
+  --hero-title-size-mobile: 1.8rem;
   --projects-title-size-mobile: 1.8rem;
   --skills-title-size-mobile: 1.8rem;
-  --contact-title-size-mobile: 1.65rem; /* ridotto su mobile */
+  --contact-title-size-mobile: 1.8rem; /* ridotto su mobile */
   --contact-linkedin-heading-size-mobile: 1.65rem;
 
   /* Immagine nella sezione LinkedIn (MOBILE) */
