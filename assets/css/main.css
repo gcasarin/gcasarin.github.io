@@ -4384,7 +4384,7 @@ section,
 }
 
 /* Override per versione mobile */
-@media (max-width: 767px) {
+@media (max-width: 768px) {
   .contact-linkedin-split__left {
     flex: 1 1 100%;
     text-align: center;
