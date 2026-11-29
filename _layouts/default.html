@@ -3,7 +3,7 @@
 
 {% include head.html %}
 
-<body>
+<body class="{% if page.url == '/' %}home-page{% elsif page.url contains '/contact' %}contact-page{% endif %}">
 
     {% if site.data.settings.google-analytics %}
         {% include google-analytics.html %}
