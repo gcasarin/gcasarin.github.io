@@ -4476,7 +4476,7 @@ section,
 .contact-linkedin-split__text {
   margin: 14px 0 24px 0;
   color: inherit;
-  font-size: 1rem;
+  font-size: inherit;
   line-height: 1.65;
 }
 
