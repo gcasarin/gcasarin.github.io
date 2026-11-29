@@ -4423,7 +4423,7 @@ section,
 
 .c-contact-form__linkedin-text {
   margin: 0 0 12px 0;
-  font-size: 0.95rem;
+  font-size: inherit;
   color: inherit;
   text-align: center;
 }
