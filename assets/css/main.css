@@ -3689,13 +3689,13 @@
 
 @media only screen and (max-width: 768px) {
     .c-page-heading__title {
-        font-size: 48px
+        font-size: 52px
     }
 }
 
 @media only screen and (max-width: 576px) {
     .c-page-heading__title {
-        font-size: 32px
+        font-size: 36px
     }
 }
 
