@@ -50,6 +50,10 @@ The dashboards are powered by structured retail transaction datasets. To ensure 
 
 ## 1. Sales Performance Dashboard
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gcasarin/Tableau_Project-Sales-and-Customer-Dashboard/main/Charts/sales_dash_live.gif" width="98%" style="border-radius: 4px;" alt="Sales Dashboard View" />
+</p>
+
 This dashboard provides a macro-level financial overview, allowing users to monitor key metrics, evaluate seasonal trends, and audit product subcategory performance.
 
 ### Key Visual Components:
@@ -58,13 +62,13 @@ This dashboard provides a macro-level financial overview, allowing users to moni
 - **Product Subcategory Analysis:** Comparative bar charts assessing sales performance against profitability across categories.
 - **Weekly Performance Matrix:** Detailed tracking of short-term performance against weekly averages to highlight high- and low-performing periods.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/gcasarin/Tableau_Project-Sales-and-Customer-Dashboard/main/Charts/sales_dash_live.gif" width="98%" style="border-radius: 4px;" alt="Sales Dashboard View" />
-</p>
-
 ---
 
 ## 2. Customer Analytics Dashboard
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gcasarin/Tableau_Project-Sales-and-Customer-Dashboard/main/Charts/customer_dash_live.gif" width="98%" style="border-radius: 4px;" alt="Customer Dashboard View" />
+</p>
 
 Designed specifically for marketing and management teams, this view shifts focus to behavioral patterns, customer segmentation, and loyalty drivers.
 
@@ -73,10 +77,6 @@ Designed specifically for marketing and management teams, this view shifts focus
 - **Customer Activity Sparklines:** Month-by-month tracking of engagement frequency and monetary value.
 - **Loyalty Distribution Plot:** Visual representation grouping customers by number of orders to quantify one-time buyers versus loyal repeat purchasers.
 - **Top Customers Ranking Table:** A detailed tabular view highlighting top 10 customers by total profit, detailing order counts and recency of last purchase.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/gcasarin/Tableau_Project-Sales-and-Customer-Dashboard/main/Charts/customer_dash_live.gif" width="98%" style="border-radius: 4px;" alt="Customer Dashboard View" />
-</p>
 
 ---
 
