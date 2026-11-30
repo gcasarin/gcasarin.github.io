@@ -83,6 +83,6 @@ This Tableau project demonstrates how structured data preparation and intuitive 
 > <span style="font-size: 1.05rem; line-height: 1.8;">
 > ▶️ **Tableau Public:** [View Live Dashboard](INSERISCI_LINK_TABLEAU_PUBLIC)<br>
 > 📌 **GitHub Repository:** [Project Source](INSERISCI_LINK_REPO_GITHUB)<br>
-> 📂 **Datasets:** [Original Dataset (by year)](INSERISCI_LINK_DATASET_ORIGINALE) • [Tableau-Ready Dataset](INSERISCI_LINK_DATASET_PULITO)<br>
+> 📂 **Datasets:** [Original Dataset] (https://github.com/gcasarin/Tableau_Project-World-Happiness-Report/tree/main/Dataset/Raw%20Data) • [Tableau-Ready Dataset](https://github.com/gcasarin/Tableau_Project-World-Happiness-Report/tree/main/Dataset/Data%20Cleaned)<br>
 > 🎓 **Program:** [Data Analytics Master — Start2Impact University](INSERISCI_LINK_MASTER)<br>
 > </span>
