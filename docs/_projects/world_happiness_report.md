@@ -3,8 +3,8 @@ layout: project
 title: "Mapping Global Happiness with Tableau"
 date: 2026-06-05
 excerpt: "An interactive Tableau dashboard analyzing the evolution and disparities of perceived happiness across more than 150 countries from 2015 to 2019."
-image: INSERISCI_URL_IMMAGINE_COPERTINA
-link: INSERISCI_LINK_TABLEAU_PUBLIC
+image: https://raw.githubusercontent.com/gcasarin/Tableau_Project-World-Happiness-Report/main/Resources/happiness_report_image.jpg
+link: https://public.tableau.com/app/profile/gabriele.casarin/viz/WorldHappinessReport_17508864371150/Dashboard1
 badges:
   - text: "Data Visualization"
     bg: "#A020F0"
@@ -25,7 +25,7 @@ Its primary goal is to analyze the evolution and disparities of perceived happin
 2. **Health & Personal Freedom:** Healthy life expectancy and freedom to make life choices.
 3. **Governance & Community:** Absence of corruption and generosity across populations.
 
-♾️ **[Explore Dashboard Live on Tableau Public](INSERISCI_LINK_TABLEAU_PUBLIC)**
+♾️ **[Explore Dashboard Live on Tableau Public](https://public.tableau.com/app/profile/gabriele.casarin/viz/WorldHappinessReport_17508864371150/Dashboard1)**
 {: .blue-infobox}
 
 ---
@@ -81,8 +81,7 @@ This Tableau project demonstrates how structured data preparation and intuitive 
 ## Links & Resources
 
 > <span style="font-size: 1.05rem; line-height: 1.8;">
-> ▶️ **Tableau Public:** [View Live Dashboard](INSERISCI_LINK_TABLEAU_PUBLIC)<br>
-> 📌 **GitHub Repository:** [Project Source](INSERISCI_LINK_REPO_GITHUB)<br>
-> 📂 **Datasets:** [Original Dataset] (https://github.com/gcasarin/Tableau_Project-World-Happiness-Report/tree/main/Dataset/Raw%20Data) • [Tableau-Ready Dataset](https://github.com/gcasarin/Tableau_Project-World-Happiness-Report/tree/main/Dataset/Data%20Cleaned)<br>
-> 🎓 **Program:** [Data Analytics Master — Start2Impact University](INSERISCI_LINK_MASTER)<br>
+> ▶️ **Tableau Public:** [View Live Dashboard](https://public.tableau.com/app/profile/gabriele.casarin/viz/WorldHappinessReport_17508864371150/Dashboard1)<br>
+> 📌 **GitHub Repository:** [Project Source](https://github.com/gcasarin/Tableau_Project-World-Happiness-Report/tree/main)<br>
+> 📂 **Datasets:** [Original Dataset](https://github.com/gcasarin/Tableau_Project-World-Happiness-Report/tree/main/Dataset/Raw%20Data) • [Tableau-Ready Dataset](https://github.com/gcasarin/Tableau_Project-World-Happiness-Report/tree/main/Dataset/Data%20Cleaned)<br>
 > </span>
