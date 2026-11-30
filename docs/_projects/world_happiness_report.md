@@ -1,6 +1,6 @@
 ---
 layout: project
-title: "World Happiness Report: Global Trends & Disparities (2015–2019)"
+title: "Mapping Global Happiness with Tableau"
 date: 2026-06-05
 excerpt: "An interactive Tableau dashboard analyzing the evolution and disparities of perceived happiness across more than 150 countries from 2015 to 2019."
 image: INSERISCI_URL_IMMAGINE_COPERTINA
@@ -9,9 +9,6 @@ badges:
   - text: "Data Visualization"
     bg: "#A020F0"
     color: "#ffffff"
-  - text: "Data Analytics"
-    bg: "#88f502"
-    color: "#2d3436"
   - text: "Tableau"
     bg: "#f56b02"
     color: "#ffffff"
