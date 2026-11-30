@@ -3655,14 +3655,14 @@
     .c-page-heading {
         max-width: 780px;
         margin: 0 auto;
-        padding: 48px 0 60px;
+        padding: 60px 0 60px;
         text-align: center
     }
 }
 
 @media only screen and (max-width: 1024px) {
     .c-page-heading {
-        padding: 80px 0 60px
+        padding: 60px 0 60px
     }
 }
 
