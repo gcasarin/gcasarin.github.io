@@ -13,7 +13,7 @@ badges:
     bg: "#f56b02"
     color: "#ffffff"
   - text: "Excel"
-    bg: "#107C41"
+    bg: "#02a149"
     color: "#ffffff"
 ---
 
