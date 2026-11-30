@@ -1,70 +1,91 @@
 ---
 layout: project
-title: "World Happiness Report: a Tableau Dashboard"
-subtitle: "Interactive exploration of global well-being trends and disparities (2015–2019)"
-date: 2024-01-15
-image: /images/projects/world-happiness-dashboard.png
-tags: [Tableau, Excel, Power Query, Data Visualization]
+title: "World Happiness Report: Global Trends & Disparities (2015–2019)"
+date: 2026-06-05
+excerpt: "An interactive Tableau dashboard analyzing the evolution and disparities of perceived happiness across more than 150 countries from 2015 to 2019."
+image: INSERISCI_URL_IMMAGINE_COPERTINA
+link: INSERISCI_LINK_TABLEAU_PUBLIC
+badges:
+  - text: "Data Visualization"
+    bg: "#A020F0"
+    color: "#ffffff"
+  - text: "Data Analytics"
+    bg: "#88f502"
+    color: "#2d3436"
+  - text: "Tableau"
+    bg: "#f56b02"
+    color: "#ffffff"
+  - text: "Excel"
+    bg: "#107C41"
+    color: "#ffffff"
 ---
-
-> **Live Dashboard:** Explore the interactive version on my [Tableau Public Profile](INSERISCI_LINK_TABLEAU_PUBLIC).
 
 ## Project Overview
+This project delivers an interactive Business Intelligence dashboard built in Tableau that visualizes data from the **World Happiness Report** spanning from **2015 to 2019**.
 
-This project is an interactive **Tableau dashboard** that visualizes data from the **World Happiness Report** spanning from **2015 to 2019**.
+Its primary goal is to analyze the evolution and disparities of perceived happiness across geographical regions and individual nations. This exploration serves as a foundational step to investigate the impact of key socio-economic drivers:
+1. **Economic & Social Factors:** GDP per capita and social support networks.
+2. **Health & Personal Freedom:** Healthy life expectancy and freedom to make life choices.
+3. **Governance & Community:** Absence of corruption and generosity across populations.
 
-Its primary goal is to analyze the evolution and disparities of perceived happiness across geographical regions and countries. This exploration serves as a foundational step to investigate the impact of key socio-economic drivers—such as **economy (GDP per capita)**, **social support**, **healthy life expectancy**, **freedom to make life choices**, **absence of corruption**, and **generosity**.
-
----
-
-## Data Sources
-
-The **World Happiness Report** is an annual survey on the state of global happiness, published on the occasion of the *International Day of Happiness* (March 20). Ranking more than 150 countries, it is widely used by governments, organizations, and civil society to inform policy decisions.
-
-* **Survey Methodology:** Scores and rankings are derived from data collected by the **Gallup World Poll**, based on respondents' evaluations of their overall quality of life.
-* **Timeframe:** Annual data covering **2015–2019**.
-* **Original Dataset:** Available divided by year [here](INSERISCI_LINK_DATASET_ORIGINALE).
+♾️ **[Explore Dashboard Live on Tableau Public](INSERISCI_LINK_TABLEAU_PUBLIC)**
+{: .blue-infobox}
 
 ---
 
 ## Tools & Techniques
 
-* **Tools:**
-  * **Microsoft Excel (Power Query):** Data cleaning, normalization, and schema preparation.
-  * **Tableau:** Data modeling, interactive visual analytics, and dashboard design.
-* **Techniques Applied:**
-  * Tableau Data Modeling & Data Blending
-  * Interactive Filters & Dynamic Parameters
-  * Calculated Fields
-  * Dashboard Actions (filter & highlight interactions)
+| Category | Technology / Method |
+| :--- | :--- |
+| **BI & Visualization** | Tableau |
+| **Data Preparation** | Microsoft Excel (Power Query) |
+| **Data Modeling** | Data Blending (Multi-table integration) |
+| **Core Techniques** | Calculated Fields, Parameters, Dynamic Filters, Dashboard Actions |
 
 ---
 
-## Data Cleaning and Preparation
+## Data Sources and Preparation
 
-Starting from the raw annual files, the data was cleaned and structured into two separate tables in Excel using **Power Query**:
+The **World Happiness Report** is an annual global survey published on the occasion of the *International Day of Happiness* (March 20), ranking more than 150 countries based on life quality evaluations collected by the **Gallup World Poll**.
 
-1. **World Happiness Report:** Contains all annual metrics and happiness indicators organized by country and year.
-2. **Countries & Continents:** A lookup table mapping each country to its corresponding continent, enabling regional segmentation and macro-level comparisons.
+Starting from the raw annual datasets (2015–2019), data cleaning and preparation were performed in **Excel using Power Query**, structuring the information into two dedicated tables:
+- **World Happiness Report:** Contains all annual happiness scores, rankings, and contributing socio-economic metrics organized by country and year.
+- **Countries & Continents:** A lookup table mapping each country to its corresponding continent, enabling macro-regional segmentation.
 
-Once imported into Tableau, the two tables were connected via **Data Blending** to support cross-dimensional filtering. You can access the Tableau-ready datasets [here](INSERISCI_LINK_DATASET_PULITO).
-
----
-
-## Key Dashboard Visualizations
-
-The dashboard guides the user from a global overview down to country-level distributions through five main components:
-
-* **Interactive Controls:** Global filters allowing users to slice the analysis by **geographical region** and **year**.
-* **Choropleth Map & Ranked Table:** A color-coded world map displaying national happiness scores with custom tooltips detailing all underlying socio-economic factors, paired with a dynamic table highlighting the **Top 10** and **Bottom 10** countries.
-* **Trend Analysis:** A bar chart tracking happiness score trajectories over the five-year window (2015–2019) to spotlight countries with notable improvements or declines.
-* **Distribution Analysis:** A box plot illustrating the statistical spread of happiness scores across regions, highlighting medians, quartiles, and outliers.
-* **Happiness Level Categorization:** A pie chart segmenting countries into three distinct happiness tiers relative to the dataset's median score.
+Once imported into Tableau, the two tables were connected via **Data Blending** to support cross-dimensional filtering across geographical hierarchies.
 
 ---
 
-## Links & References
+## Dashboard Visual Components & Analysis Results
 
-* [Tableau Public Dashboard](INSERISCI_LINK_TABLEAU_PUBLIC)
-* [GitHub Repository](INSERISCI_LINK_REPO_GITHUB)
-* *Project developed as part of the Data Analytics Master — Start2Impact University*
+The dashboard guides users from a global geographical overview down to country-level distributions through five interactive visual modules:
+
+### Key Visual Components:
+- **Interactive Controls:** Global filters allowing users to dynamically slice the analysis by **geographical region** and **year**.
+- **Choropleth Map & Ranked Table:** A color-coded world map displaying national happiness scores, enriched with detailed tooltips showing all underlying socio-economic factors for each country. Below the map, a dynamic table highlights the **Top 10** and **Bottom 10** countries in terms of happiness.
+- **Trend Analysis:** A bar chart illustrating happiness score trajectories over the five-year period (2015–2019), enabling users to spot countries with significant improvements or declines.
+- **Distribution Analysis:** A box plot visualizing the statistical distribution of happiness scores across regions, highlighting medians, quartiles, and outliers.
+- **Happiness Level Categorization:** A pie chart segmenting countries into three distinct happiness tiers based on the dataset's overall median score.
+
+<!-- Opzionale: scommenta e inserisci il link allo screenshot/GIF della dashboard
+<p align="center">
+  <img src="INSERISCI_URL_SCREENSHOT_DASHBOARD" width="98%" style="border-radius: 4px;" alt="World Happiness Dashboard View" />
+</p>
+-->
+
+---
+
+## Conclusions
+
+This Tableau project demonstrates how structured data preparation and intuitive visual analytics can turn multi-year global survey data into clear, actionable insights. By combining geographical mapping, historical trends, and statistical distribution analysis, the dashboard provides an accessible framework for policymakers, researchers, and anyone interested in understanding the dynamics of global well-being.
+
+---
+
+## Links & Resources
+
+> <span style="font-size: 1.05rem; line-height: 1.8;">
+> ▶️ **Tableau Public:** [View Live Dashboard](INSERISCI_LINK_TABLEAU_PUBLIC)<br>
+> 📌 **GitHub Repository:** [Project Source](INSERISCI_LINK_REPO_GITHUB)<br>
+> 📂 **Datasets:** [Original Dataset (by year)](INSERISCI_LINK_DATASET_ORIGINALE) • [Tableau-Ready Dataset](INSERISCI_LINK_DATASET_PULITO)<br>
+> 🎓 **Program:** [Data Analytics Master — Start2Impact University](INSERISCI_LINK_MASTER)<br>
+> </span>
