@@ -1,6 +1,6 @@
 ---
 layout: page
-title:  About
+title:  About me
 description: This is about page
 date:   2025-01-21 15:01:35 +0300
 image:  '/images/about.jpeg'
