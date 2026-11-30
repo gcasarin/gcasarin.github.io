@@ -18,7 +18,7 @@ badges:
 ---
 
 ## Project Overview
-This project delivers an interactive Business Intelligence dashboard built in Tableau that visualizes data from the **World Happiness Report** spanning from **2015 to 2019**.
+This project delivers an interactive dashboard built in Tableau that visualizes data from the **World Happiness Report** spanning from **2015 to 2019**.
 
 Its primary goal is to analyze the evolution and disparities of perceived happiness across geographical regions and individual nations. This exploration serves as a foundational step to investigate the impact of key socio-economic drivers:
 1. **Economic & Social Factors:** GDP per capita and social support networks.
