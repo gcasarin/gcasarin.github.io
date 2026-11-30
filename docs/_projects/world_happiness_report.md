@@ -28,6 +28,7 @@ Its primary goal is to analyze the evolution and disparities of perceived happin
 ♾️ **[Explore Dashboard Live on Tableau Public](https://public.tableau.com/app/profile/gabriele.casarin/viz/WorldHappinessReport_17508864371150/Dashboard1)**
 {: .blue-infobox}
 
+[Dashboard with fiters in action](https://github.com/gcasarin/Tableau_Project-World-Happiness-Report/blob/main/Resources/filters_in_action.gif)
 ---
 
 ## Tools & Techniques
@@ -64,11 +65,7 @@ The dashboard guides users from a global geographical overview down to country-l
 - **Distribution Analysis:** A box plot visualizing the statistical distribution of happiness scores across regions, highlighting medians, quartiles, and outliers.
 - **Happiness Level Categorization:** A pie chart segmenting countries into three distinct happiness tiers based on the dataset's overall median score.
 
-<!-- Opzionale: scommenta e inserisci il link allo screenshot/GIF della dashboard
-<p align="center">
-  <img src="INSERISCI_URL_SCREENSHOT_DASHBOARD" width="98%" style="border-radius: 4px;" alt="World Happiness Dashboard View" />
-</p>
--->
+[Dashboard in action with country selection](https://github.com/gcasarin/Tableau_Project-World-Happiness-Report/blob/main/Resources/country_selection.gif)
 
 ---
 
