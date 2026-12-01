@@ -19,7 +19,7 @@ badges:
 ---
 
 ## Project Overview
-This project explores how a data-driven marketplace can connect small local wine producers with enthusiasts worldwide by importing and analyzing two large Kaggle datasets containing roughly 300'000 wine reviews with details on variety, origin, winery, price, and tasting notes.
+This project explores how a data-driven marketplace can better connect small local wine producers with enthusiasts worldwide by importing and analyzing two large Kaggle datasets containing roughly 300'000 wine reviews with details on variety, origin, winery, price, and tasting notes.
 
 The main goals of this exploratory data analysis (EDA) are:
 * **Identify trends:** Discover popular varieties and wineries and examine how prices behave across major wine types.
@@ -47,9 +47,19 @@ The main goals of this exploratory data analysis (EDA) are:
 The raw data comes from two large datasets on Kaggle containing almost 300 thounsand wine enthusiast reviews.
 
 ### Data Cleaning:
-* **Column Pruning & Ordering:** Dropped index artifacts (`Unnamed: 0`) and `taster_twitter_handle`, then aligned columns across datasets.
-* **Deduplication & Merging:** Removed duplicate records within each dataset (53,079 in the first dataset and 9,983 in the second) and merged unique rows into a single dataframe of **169,675 records**.
-* **Feature Engineering:** Extracted bottle vintage information from the `title` field to create a dedicated `Vintage` feature for time-based comparisons.
+* **Column Selection:** Dropped columns not useful for analysis, then aligned columns across datasets.
+* **Deduplication & Merging:** Removed duplicate records within each dataset and merged unique rows into a single dataframe.
+* **Feature Engineering:** Extract bottle vintage information from the `title` field to create a dedicated `Vintage` feature for time-based comparisons.
+
+```python
+# Using 'regular expression' to retrieve the vintage from 'title' feature
+
+pattern = r'\b(19\d{2}|20\d{2})\b'
+
+df['vintage']=df['title'].str.extract(pattern).astype('Int64')
+df.head()
+```
+![feature engineering: column vintage extraction](https://raw.githubusercontent.com/gcasarin/Python_Project-EDA-Wine-Marketplace/main/Resources/column_vintage.png)
 
 ---
 
