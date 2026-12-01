@@ -1,6 +1,6 @@
 ---
 layout: project
-title: "Exploratory Data Analysis for a Wine Marketplace with Python"
+title: "EDA for a Wine Marketplace with Python"
 date: 2026-12-01
 excerpt: "An exploratory data analysis (EDA) on nearly 300,000 wine reviews to uncover pricing trends, top-rated regions, outliers, and value-for-money gems for a data-driven marketplace."
 image: https://raw.githubusercontent.com/gcasarin/Python_Project-EDA-Wine-Marketplace/main/Resources/wine_marketplace_cover.jpg
