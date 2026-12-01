@@ -7,13 +7,13 @@ image: https://raw.githubusercontent.com/gcasarin/Python_Project-EDA-Wine-Market
 link: https://github.com/gcasarin/Python_Project-EDA-Wine-Marketplace
 
 badges:
-  - text: "Data Science"
+  - text: "Data Analysis"
     bg: "#00cec9"
     color: "#ffffff"
-  - text: "Exploratory Analysis"
+  - text: "Data Visualization"
     bg: "#828dab"
     color: "#ffffff"
-  - text: "Python"
+  - text: "Google Colab"
     bg: "#f5dd02"
     color: "#2d3436"
 ---
