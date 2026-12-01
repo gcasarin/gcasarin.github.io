@@ -27,7 +27,7 @@ The main goals of this exploratory data analysis (EDA) are:
 * **Uncover hidden gems:** Surface strong quality-to-price picks, keyword-based searches (such as *"dry"*), and sommelier/taster recommendations.
 * **Spot outliers:** Analyze price dispersion and high-end outliers that can skew perceived market value.
 
-🔗 **[View Full Python Notebook on GitHub](https://github.com/gcasarin/Python_Project-EDA-Wine-Marketplace)**
+🔗 **[View Full Python Notebook on Google Colab](https://colab.research.google.com/drive/1ixCTimDgQBkPmKL_pcCdoLHYk6hYC2Bo?usp=sharing)**
 {: .blue-infobox}
 
 ---
