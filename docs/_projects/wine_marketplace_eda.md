@@ -19,11 +19,11 @@ badges:
 ---
 
 ## Project Overview
-This project explores how a data-driven marketplace can connect small local wine producers with enthusiasts worldwide by analyzing two large Kaggle datasets containing roughly 280,000–300,000 wine reviews with details on variety, origin, winery, price, and tasting notes.
+This project explores how a data-driven marketplace can connect small local wine producers with enthusiasts worldwide by importing and analyzing two large Kaggle datasets containing roughly 300'000 wine reviews with details on variety, origin, winery, price, and tasting notes.
 
 The main goals of this exploratory data analysis (EDA) are:
 * **Identify trends:** Discover popular varieties and wineries and examine how prices behave across major wine types.
-* **Evaluate quality:** Inspect high-scoring wines—including 100-point bottles—and compare ratings across countries, regions, and vintages.
+* **Evaluate quality:** Inspect high-scoring wines and compare ratings across countries, regions, and vintages.
 * **Uncover hidden gems:** Surface strong quality-to-price picks, keyword-based searches (such as *"dry"*), and sommelier/taster recommendations.
 * **Spot outliers:** Analyze price dispersion and high-end outliers that can skew perceived market value.
 
@@ -44,9 +44,9 @@ The main goals of this exploratory data analysis (EDA) are:
 
 ## Data Cleaning & Manipulation
 
-The raw data comes from two Wine Enthusiast review datasets on Kaggle (`winemag-data_first150k.csv` with 150,930 rows and `winemag-data-130k-v2.csv` with 129,971 rows).
+The raw data comes from two large datasets on Kaggle containing almost 300 thounsand wine enthusiast reviews.
 
-### Key Preparation Steps:
+### Data Cleaning:
 * **Column Pruning & Ordering:** Dropped index artifacts (`Unnamed: 0`) and `taster_twitter_handle`, then aligned columns across datasets.
 * **Deduplication & Merging:** Removed duplicate records within each dataset (53,079 in the first dataset and 9,983 in the second) and merged unique rows into a single dataframe of **169,675 records**.
 * **Feature Engineering:** Extracted bottle vintage information from the `title` field to create a dedicated `Vintage` feature for time-based comparisons.
