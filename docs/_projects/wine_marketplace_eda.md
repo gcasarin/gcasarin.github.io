@@ -8,12 +8,12 @@ link: https://github.com/gcasarin/Python_Project-EDA-Wine-Marketplace
 
 badges:
   - text: "Data Analysis"
-    bg: "#00cec9"
+    bg: "#f20266"
     color: "#ffffff"
   - text: "Data Visualization"
-    bg: "#828dab"
+    bg: "#A020F0"
     color: "#ffffff"
-  - text: "Google Colab"
+  - text: "Python"
     bg: "#f5dd02"
     color: "#2d3436"
 ---
