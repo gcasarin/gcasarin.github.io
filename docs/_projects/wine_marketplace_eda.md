@@ -65,35 +65,17 @@ df.head()
 
 ## Exploratory Data Analysis (EDA)
 
-Preliminary numerical statistics across the combined 169,675 rows (156,836 with a recorded price) show scores (`points`) ranging from **80 to 100** (mean **88.24**, median **88.00**, standard deviation **3.15**), while prices span from **$4 to $3,300** (mean **$34.67**, median **$25.00**, IQR **$16–$40**, standard deviation **$39.93**).
+Preliminary numerical statistics across the cleaned dataset show reviewed wine scores (`points`) ranging from **80 to 100** (mean **88.24**, median **88.00**, std **3.15**), while bottle prices span from **$4 to $3,300** (mean **$34.67**, median **$25.00**, IQR **$24**, std **$39.93**).
+
+![bottle price boxplot](https://raw.githubusercontent.com/gcasarin/Python_Project-EDA-Wine-Marketplace/main/Resources/price_boxplot.png)
+
 
 ### Key Insights & Questions Explored:
 * **Price Skew & Outliers:** High standard deviation and a maximum price of $3,300 point to strong upper-tail outliers, whereas quartiles remain tightly clustered around everyday-to-mid-range bottles.
 * **Targeted Marketplace Queries:** The analysis is structured around actionable catalog questions—top-rated wines by country, average prices for the top 10 varieties, top vintages, selectable price-to-quality picks, and description keyword filtering (e.g., *"dry"*).
 
 ```python
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
-import plotly.express as px
 
-df1 = pd.read_csv(r"winemag-data_first150k.csv")
-df2 = pd.read_csv(r"winemag-data-130k-v2.csv")
-
-df1 = df1.drop(columns="Unnamed: 0")
-df2 = df2.drop(columns=["Unnamed: 0", "taster_twitter_handle"])
-
-df1 = df1.loc[~df1.duplicated()].reset_index(drop=True).copy()
-df2 = df2[~df2.duplicated()].reset_index(drop=True).copy()
-
-df = (
-    pd.concat([df2, df1], axis=0)
-    .drop_duplicates(
-        subset=["variety", "points", "price", "designation", "winery", "description"]
-    )
-    .reset_index(drop=True)
-)
 ```
 
 ---
