@@ -65,7 +65,8 @@ df.head()
 
 ## Exploratory Data Analysis (EDA)
 
-Preliminary numerical statistics across the cleaned dataset show reviewed wine scores (`points`) ranging from **80 to 100** (mean **88.24**, median **88.00**, std **3.15**), while bottle prices span from **$4 to $3,300** (mean **$34.67**, median **$25.00**, IQR **$24**, std **$39.93**).
+### Univariate & Correlation analysis
+Preliminary numerical statistics across the cleaned dataset show reviewed wine scores (`points`) ranging from **80 to 100** (mean **88.24**, median **88.00**, std **3.15**), while bottle prices span from **$4 to $3,300** (mean **$34.67**, median **$25.00**, IQR **$24**, std **$39.93**), revealing the existance of upper extreme outliers (bottles of 10x higher price compared to average).
 
 ![bottle price boxplot](https://raw.githubusercontent.com/gcasarin/Python_Project-EDA-Wine-Marketplace/main/Resources/price_boxplot.png)
 
