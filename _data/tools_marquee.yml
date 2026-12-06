@@ -12,7 +12,10 @@ items:
     icon: /images/icons/tableau.svg
   - name: Matlab
     icon: /images/icons/matlab.svg
-  - name: CAPM
-    icon: /images/icons/capm.png
   - name: Github
     icon: /images/icons/github.svg
+  - name: Microsoft Project
+    icon: /images/icons/microsoft-project.svg
+  - name: CAPM
+    icon: /images/icons/capm.png
+
