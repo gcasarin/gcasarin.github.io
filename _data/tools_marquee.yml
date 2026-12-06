@@ -10,10 +10,10 @@ items:
     icon: /images/icons/scikit-learn.svg
   - name: Tableau
     icon: /images/icons/tableau.svg
-  - name: Matlab
-    icon: /images/icons/matlab.svg
   - name: Github
     icon: /images/icons/github.svg
+  - name: Matlab
+    icon: /images/icons/matlab.svg
   - name: Microsoft Project
     icon: /images/icons/microsoft-project.svg
   - name: CAPM
